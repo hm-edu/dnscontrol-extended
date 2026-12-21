@@ -6,5 +6,5 @@ COPY . ./
 
 RUN CGO_ENABLED=0 GOOS=linux go build -o dnscontrol-extended
 
-FROM ghcr.io/dnscontrol/dnscontrol:5.11.0@sha256:101335f4113acf398033e3978ca525bda277d383f7a03b0c5587bd5ecef73a67
+FROM ghcr.io/dnscontrol/dnscontrol:5.13.0@sha256:231b14457dd9b8c9b5ff8441cb2fe956dafa434568e63956b2c55e09b5afb8f1
 COPY --from=0 /app/dnscontrol-extended /usr/local/bin/dnscontrol-extended
