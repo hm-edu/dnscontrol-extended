@@ -3,8 +3,8 @@ module github.com/hm-edu/dnscontrol-extended
 go 1.27.3
 
 require (
-	codeberg.org/miekg/dns v0.6.152
-	github.com/DNSControl/dnscontrol/v5 v5.11.0
+	codeberg.org/miekg/dns v0.6.158
+	github.com/DNSControl/dnscontrol/v5 v5.13.0
 	github.com/spf13/cobra v1.10.2
 	gitlab.com/gitlab-org/api/client-go/v3 v3.72.0
 	go.uber.org/zap v1.28.0
@@ -23,9 +23,9 @@ require (
 	github.com/qdm12/reprint v0.0.0-20200326205758-722754a53494 // indirect
 	github.com/spf13/pflag v1.1.0 // indirect
 	go.uber.org/multierr v1.11.0 // indirect
-	golang.org/x/crypto v0.60.0 // indirect
-	golang.org/x/net v0.64.0 // indirect
+	golang.org/x/crypto v0.61.0 // indirect
+	golang.org/x/net v0.65.0 // indirect
 	golang.org/x/oauth2 v0.38.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
-	golang.org/x/text v0.44.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
+	golang.org/x/text v0.45.0 // indirect
 )
